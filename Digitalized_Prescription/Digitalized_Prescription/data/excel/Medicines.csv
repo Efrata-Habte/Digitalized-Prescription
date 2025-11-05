@@ -1,0 +1,10 @@
+medicines,frequency,,,,
+chloroquin,QD,BID,TID,QID,
+mefloquin,QD,BID,TID,QID,QHS
+doxycyclien,QD,BID,TID,QID,QAM
+paracetamol,QD,BID,,,
+panadol,TID,QID,,,
+naproxyn,QHS,QAM,,,
+ciprofloxacin,QD,BID,TID,QID,
+doxycycline,TID,QID,,,
+tetracycline,QHS,QAM,,,
